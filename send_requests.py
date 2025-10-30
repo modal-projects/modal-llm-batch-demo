@@ -14,7 +14,7 @@ def get_prompt(text_input_length):
 
 async def main():
     parser = argparse.ArgumentParser(description='Process a specified number of requests')
-    parser.add_argument('-n', '--num_requests', type=int, default=1000)
+    parser.add_argument('-n', '--num_requests', type=int, default=10)
     args = parser.parse_args()
 
     num_requests = args.num_requests

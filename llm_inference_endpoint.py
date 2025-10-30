@@ -15,8 +15,8 @@ app = modal.App("llm-batch-inference-demo")
 
 here = Path(__file__).parent
 
-# MODEL_ID = "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8"
-MODEL_ID = "Qwen/Qwen3-4B-Instruct-2507-FP8" # FIXME
+MODEL_ID = "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8"
+# MODEL_ID = "Qwen/Qwen3-4B-Instruct-2507-FP8" # For Testing
 
 volume = modal.Volume.from_name("demo-volume", create_if_missing=True)
 VOLUME_PATH = Path("/vol")
